@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Profile | DiaPredict</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#f1f8ff,#e0f7fa);
+}
+
+.container{
+width:420px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+color:#0d1b2a;
+}
+
+input{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:12px;
+font-size:16px;
+outline:none;
+}
+
+input:focus{
+border-color:#ff7b54;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+background:#ff7b54;
+color:white;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#e8643d;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:18px;
+text-decoration:none;
+color:#ff7b54;
+font-weight:600;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Edit Profile</h1>
+
+<form method="POST">
+<input type="text" name="name" value="{{ user[1] }}" required>
+<input type="number" name="age" value="{{ user[4] }}" required>
+
+<button type="submit">Save Changes</button>
+</form>
+
+<a href="/profile" class="back">Back to Profile</a>
+
+</div>
+
+</body>
+</html>

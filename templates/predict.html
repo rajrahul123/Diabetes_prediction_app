@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav>
+<div class="logo">DiaPredict</div>
+
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/predict">Predict</a></li>
+<li><a href="/profile">Profile</a></li>
+</ul>
+</nav>
+
+<div class="container">
+<div class="card">
+
+<h1>Enter Health Details</h1>
+<p>Fill your information to predict diabetes risk</p>
+
+<form action="/result">
+
+<div class="form-grid">
+<input placeholder="Pregnancies">
+<input placeholder="Glucose">
+<input placeholder="Blood Pressure">
+<input placeholder="BMI">
+<input placeholder="Age">
+</div>
+
+<button type="submit">Predict Now</button>
+
+</form>
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | DiaPredict</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#e0f7fa,#f1f8ff);
+}
+
+.container{
+width:420px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+h1{
+text-align:center;
+margin-bottom:10px;
+color:#0d1b2a;
+}
+
+p{
+text-align:center;
+color:#666;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:12px;
+font-size:16px;
+outline:none;
+}
+
+input:focus{
+border-color:#ff7b54;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+background:#ff7b54;
+color:white;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e8643d;
+}
+
+.bottom{
+margin-top:20px;
+text-align:center;
+}
+
+.bottom a{
+color:#ff7b54;
+text-decoration:none;
+font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Welcome Back</h1>
+<p>Login to continue</p>
+
+<form method="POST" action="/login">
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<div class="bottom">
+Don't have account?
+<a href="/register">Create Account</a>
+</div>
+
+</div>
+
+</body>
+</html>
